@@ -1,9 +1,9 @@
 [project]
-name = "uv-docs"
+name = "iflow-mcp_stevenbtw_uv-docs"
 version = "0.1.0"
 description = "A UV Documentation MCP server"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.10"
 dependencies = [
     "mcp>=1.4.1",
     "aiohttp>=3.9.0",
@@ -21,3 +21,6 @@ build-backend = "hatchling.build"
 
 [project.scripts]
 uv-docs = "uv_docs:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/uv_docs"]
